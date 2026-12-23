@@ -6,7 +6,7 @@ A **zero-dependency, pure Lean 4 core** formalization of selected **Layer 1** ma
 - **No `sorry`** (all theorems are kernel-checked)
 - **No `native_decide`** (avoids trusting the native compiler backend via `Lean.ofReduceBool`)
 
-> **Build note**: These source files were written and hand-audited against Lean 4 (`v4.14.0`) core semantics without an attached live compiler in the authoring session. Please run `lake build` and the axiom check below locally to confirm compilation on your toolchain.
+> **Build note**: These source files were written and hand-audited against Lean 4 (`v4.37.1`) core semantics without an attached live compiler in the authoring session. Please run `lake build` and the axiom check below locally to confirm compilation on your toolchain.
 
 ---
 
@@ -14,7 +14,7 @@ A **zero-dependency, pure Lean 4 core** formalization of selected **Layer 1** ma
 
 ```text
 nfat-lean/
-├── lean-toolchain          # leanprover/lean4:v4.14.0
+├── lean-toolchain          # leanprover/lean4:v4.37.1
 ├── lakefile.lean           # Pure Lean 4 core package definition
 ├── NFAT.lean               # Root module importing all four sub-modules
 ├── Main.lean               # Summary executable (`nfat_check`)
@@ -32,7 +32,7 @@ nfat-lean/
 
 ### Prerequisites
 
-Install Lean 4 via [`elan`](https://github.com/leanprover/elan). The repository pins `leanprover/lean4:v4.14.0` in `lean-toolchain`.
+Install Lean 4 via [`elan`](https://github.com/leanprover/elan). The repository pins `leanprover/lean4:v4.37.1` in `lean-toolchain`.
 
 ### Build and Run
 
