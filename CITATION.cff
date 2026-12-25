@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this monograph, formal verification files, or software prototypes, please cite it using the metadata below."
+title: "No Form Action Theory"
+type: software
+authors:
+  - family-names: "Sun"
+    given-names: "Hongbo"
+    # orcid: "https://orcid.org/0009-0005-4318-2670"
+version: "12"
+date-released: "2026-12-19"
+repository-code: "https://github.com/noformact/No-Form-Action-Theory"
+url: "https://github.com/noformact/No-Form-Action-Theory"
+license: MIT
+keywords:
+  - metaphysics
+  - philosophy
+  - formal ontology
+  - isolation logic
+  - group theory
+  - lean 4
+  - philosophy of science
+  - consciousness
+preferred-citation:
+  type: book
+  authors:
+    - family-names: "Sun"
+      given-names: "Hongbo"
+  title: "No Form Action Theory"
+  version: "12"
+  year: 2026
+  date-released: "2026-12-19"
+  url: "https://github.com/noformact/No-Form-Action-Theory"
+  license: CC-BY-4.0
