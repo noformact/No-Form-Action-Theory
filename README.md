@@ -1,19 +1,75 @@
-No Form Action Theory(Version 12– December 19, 2026)
+# No Form Action Theory (NFAT)
 
-Contemporary science operates upon domain-specific axioms---such as the superposition principle in quantum mechanics, gauge symmetries in the Standard Model, and the ZFC axioms in set theory---which are treated as empirical givens or mathematical postulates. This monograph introduces No Form Action Theory (NFAT), a comprehensive metaphysical framework that transcends traditional reductionism by establishing a unified ontological foundation for these disparate axioms. Proceeding from the absolute identity of ``No Form,'' the theory deduces an indivisible triadic interaction of fundamental actions: Isolation ($I$), Motive Force ($D$), and Manifestation ($M$). By mapping this dynamic trinity to strict algebraic and topological structures---anchored in the Ontological Tensor-Group ($\mathcal{TG} \cong S_4$)---NFAT demonstrates deep structural isomorphisms across logic, mathematics, fundamental physics, and consciousness, extending in the broader research program to theoretical biology, harmonic acoustics, and social institutions. Rather than attempting to replace empirical scientific calculations, this work serves as a ``First Philosophy,'' arguing that the foundational architectures of nature emerge---via explicit ontological-physical bridge principles---as structured algebraic projections of a single, self-sustaining ontological logic.
+**Version 12 — December 19, 2026 | Author: Hongbo Sun**
 
-What is no form? The simplest answer is: if Aristotle systematically grasped and operationalized form, then this work systematically clarifies and operationalizes no form. Across two and a half millennia, philosophy in the Aristotelian lineage has remained overwhelmingly anchored in the paradigm of form. Even those thinkers across East and West who profoundly confronted the indeterminate or formless---from Anaximander, Plotinus, and Schelling to Heidegger, Laozi, and N\={a}g\={a}rjuna---either subordinated it to formal actuality, exiled it beyond rational articulation, or preserved it solely through non-algebraic apophasis, because no operable understanding of no form can be attained from within a purely one-dimensional paradigm of form.
+A systematic metaphysical research program—accompanied by formal verification, empirical audit scripts, and computational prototypes—exploring an operational ontology grounded in **Form** and **No Form**, the **Ontological Tensor-Group** ($\mathcal{TG} \cong S_4$), and the indivisible triad of **Isolation** ($I$), **Motive Force** ($D$), and **Manifestation** ($M$).
 
-No form action theory introduces a foundational two-dimensional framework composed of ``form'' and ``no form.'' ``No form'' possesses no formal determinacy in itself; yet precisely free of determinate boundaries, it possesses an intrinsic, absolute identity. This identity serves as the ontological adhesive of the entire framework, grounding the mutual transformation, structural closure, and unity of the fundamental actions and formal structures generated from no form.
+> 📄 **Full Monograph**: [`No Form Action Theory(Version 12).pdf`](./No%20Form%20Action%20Theory(Version%2012).pdf) *(consider renaming to `NFAT_v12.pdf` for cleaner URLs)*
 
-The combination of no form and form generates three of the most fundamental actions:
+---
 
-(1) Manifestation action: Enables the form and essence of things to be presented, perceived, or understood. Related to consciousness, transparency, and essence.
-	
-(2) Isolation action: Enables things to become independent, distinguishable individuals or concepts, establishing boundaries and structures. Related to being, entity, and logical certainty.
-	
-(3) Motive force action: Drives the change, movement, generation, and transformation of things. Related to freedom, subject, cause, and energy.
+## Repository Map
 
-No form action is the most fundamental action of this world, the highest-level action. These three actions do not exist in isolation; rather, they are mutually transformed and unified through the identity of no form, constituting the most fundamental operational model of the universe.
+| Path | Purpose | Contents |
+| :--- | :--- | :--- |
+| `NFAT_v12.pdf` | Primary monograph (730 pp.) | Full philosophical, logical, mathematical, physical, biological, and consciousness framework (Version 12) |
+| [`lean_verify/`](./lean_verify) | Formal verification | *\[List your Lean 4 files/theorems here, e.g., `S4` uniqueness, Isolation Logic axioms, and build command `lake build`\]* |
+| [`python_verify/`](./python_verify) | Empirical & numerical audits | *\[List verification scripts here, e.g., `test_vchem_6fold.py` — 35 genetic codes audit vs. live NCBI `gc.prt`\]* |
+| [`app/`](./app) | Computational prototypes | *\[List apps/tools here, e.g., `isolation_logic.py` (two-stratum 4-valued logic), `nfat_hypothesis_generator.py` v0.2\]* |
 
-No form action theory is an extremely grand, original, and highly systematic philosophical framework. It takes 'form and no form' as its foundation, and through the three fundamental actions and their transformational relationships, it constructs a theoretical framework capable of uniformly explaining the core issues across a wide range of fields—from ontology, epistemology, and logic, to consciousness, the foundations of science (mathematics, physics), and even aesthetics and ethics. Its most prominent feature is the deep integration of philosophical speculation with logic, mathematics, and physics, which makes philosophy the foundation for these disciplines and allows the perspectives of philosophy and these disciplines to mutually corroborate each other.
+---
+
+## Core Idea (In Two Minutes)
+
+Contemporary sciences operate on domain-specific postulates (quantum superposition, Standard Model gauge symmetries, ZFC axioms). Rather than replacing empirical science, NFAT proposes a **First Philosophy** structured around two foundational dimensions—**Form** and **No Form**—whose coupling generates three indivisible operational actions:
+
+1. **Manifestation ($M$)** — enables form and essence to be presented, perceived, or understood (associated with presence, transparency, and consciousness).
+2. **Isolation ($I$)** — establishes boundaries, individuals, and conceptual distinctions (associated with entity, structure, and logical certainty).
+3. **Motive Force ($D$)** — drives change, generation, and transformation (associated with causality, freedom, energy, and dynamics).
+
+Algebraically, these three actions plus zero-determinacy No Form ($e$) close into the Klein four-group $V_4$, whose faithful dynamical automorphism group $S_3 = \mathrm{Aut}(V_4)$ yields the unique minimal semidirect extension $\mathcal{TG} = V_4 \rtimes S_3 \cong S_4$.
+
+If Aristotle systematized *form*, NFAT attempts to make *no form* operationally tractable—engaging historical engagements across West and East, from Anaximander, Plotinus, Kant, Schelling, and Heidegger to Laozi, Wang Bi, and Nāgārjuna.
+
+---
+
+## Epistemic Stratification & Falsifiability
+
+To keep pure mathematics cleanly separated from bridge assumptions and open empirical questions, claims across this repository are explicitly tagged across three layers:
+
+- **Layer 1 (Strict Algebraic / Logical Theorems)** — parameter-free finite-group, Lie-algebraic, and lattice-theoretic deductions (e.g., $\mathcal{TG} \cong S_4$, $\mathbf{3}\downarrow_{V_4} = \mathbf{1}_a\oplus\mathbf{1}_b\oplus\mathbf{1}_c$, Isolation Logic algebraic laws).
+- **Layer 2 (Explicit Bridge Principles)** — ontological mappings connecting Layer 1 structures to spacetime, gauge theory, molecular coding, and cognition.
+- **Layer 3 (Open Problems & Empirical Tests)** — quantitative calculations and falsifiable predictions open to refutation.
+
+### Notable Retractions & Live Audit Status
+
+In keeping with falsificationist discipline, failed hypotheses and open discrepancies are preserved transparently rather than erased:
+
+- **Retracted (Ch. 5.3)**: The $A_5$ regular-dodecahedron attractor hypothesis for the 20 amino acids failed PCA physicochemical testing (minimum angle $0.68^\circ$ vs. $41.81^\circ$, Procrustes RMS $69.3^\circ$, ARI $\approx 0$).
+- **Retracted (Ch. 3.11)**: Earlier reflection-positivity reconstruction chain withdrawn with an explicit $6\times 6$ counterexample matrix ($\lambda_{\min} = -0.1235 < 0$).
+- **Corrected (Ch. 3.14.8)**: Earlier single-qubit $S^1$ no-go theorem withdrawn and replaced with an explicit classical regional-POVM simulation $\psi(x) = \sqrt{\pi\sin x}$.
+- **Open (Ch. 4.2 / Ch. 4.9)**: One-loop Standard Model running from $\sin^2\theta_W(\Lambda_{\mathrm{dec}}) = 3/8$ leaves a threshold gap ($\Delta\alpha_{\mathrm{em}}^{-1} \approx +7.0$ at 1-loop, $+7.6$ at 2-loop); cosmological baseline $(V_M)^{-\alpha_U^{-1}} \approx 9.91\times 10^{-126}$ differs from $\rho_\Lambda^{\mathrm{obs}}/M_{\mathrm{Pl}}^4 \approx 1.13\times 10^{-123}$ by a factor of $\approx 1.14\times 10^2$.
+- **Boundary-Refined (Ch. 5.2)**: Across 35 audited natural and synthetic genetic codes (`python_verify/`), `#6-fold > 3` has `0/35` violations and Standard-Code alignment hits $p = 0.0365\text{–}0.0394$ under $8\times 8$ box nulls, while Table 13 exhibits a $g_1$ axis collision (`Gly, Leu`) and natural cross-box reassignments are driven primarily by $d_H = 1$ mutation accessibility ($p = 0.00779$).
+
+---
+
+## AI Co-Creation Disclosure
+
+As documented in Section 1.0.6 of the monograph, the foundational metaphysics (Form / No Form two-dimensional framework, $I\text{–}D\text{–}M$ trinity, Isolation Logic, Logic of Identity) was originated by the human author. Large Language Models assisted with high-dimensional structural search, formalization, and auditing, subject to human review and Layer 1–3 demarcation.
+
+---
+
+## Quick Start
+
+```bash
+git clone https://github.com/noformact/No-Form-Action-Theory.git
+cd No-Form-Action-Theory
+# Add exact commands for lean_verify/, python_verify/, and app/
+```
+
+---
+
+## Citation & License
+
+- **Author**: Hongbo Sun (2026), *No Form Action Theory*, Version 12 (December 19, 2026).
+- **License**: *\[Add a `LICENSE` file — e.g., MIT/Apache-2.0 for code, CC BY 4.0 for the monograph PDF\]*.
