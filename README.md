@@ -1,4 +1,5 @@
 # No Form Action Theory (NFAT)
+[![DOI](https://zenodo.org/badge/github/1144888605.svg)](https://doi.org/10.5281/zenodo.25643843)
 
 **Version 12 — December 19, 2026 | Author: Hongbo Sun**
 
